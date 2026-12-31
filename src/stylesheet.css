@@ -1,0 +1,6 @@
+.removable-media-idle { color: #ffffff; }
+.removable-media-read { color: #62a0ea; }
+.removable-media-write { color: #ff7800; }
+.removable-media-title { font-weight: bold; }
+.removable-media-detail { font-size: 0.9em; }
+.removable-media-labels { min-width: 17em; }
