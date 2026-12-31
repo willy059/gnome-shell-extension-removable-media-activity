@@ -25,13 +25,25 @@ GNOME Shell 51, with UDisks2 and GVfs (installed by default with GNOME).
 
 ## Installation
 
+### Arch Linux (AUR)
+
+The [gnome-shell-extension-removable-media-activity](https://aur.archlinux.org/packages/gnome-shell-extension-removable-media-activity) package is available on the AUR, for example with `paru`:
+
+```sh
+paru -S gnome-shell-extension-removable-media-activity
+```
+
+### Other distributions
+
 Download the zip from the [releases page](https://github.com/willy059/gnome-shell-extension-removable-media-activity/releases), then:
 
 ```sh
 gnome-extensions install removable-media-activity@willy059.github.io.shell-extension.zip
 ```
 
-Log out and back in, then:
+### Enable it
+
+With either method, log out and back in, then:
 
 ```sh
 gnome-extensions enable removable-media-activity@willy059.github.io
